@@ -1,0 +1,97 @@
+<! DOCTYPE html>
+<head>
+    <title> Resume </title>
+</head
+    
+<body>
+
+    <p> <h3>STUDENTS REGISTRATION FORM</h3> </p>
+    <p> Please fill out the form below </p>
+    <hr>
+<fieldset>
+    <legend>Personal Information</legend>
+    
+    <label for="fullname">Full name:</label>
+    <input type="text" id="Full Name" name="fullname">
+    
+    <br><br>
+    
+    <label for="email">Email:</label>
+    <input type="text" id="Email" name="email">
+    
+    <br><br>
+    
+    <label for="password">Password:</label>
+    <input type="text" id="Password" name="password">
+    
+    <br><br>
+    
+    <label for="birthdate"> Birthdate:</label>
+    <input type="birthdate" id="Birthdate" name="birthdate">
+    <input type="date">
+    
+    <br><br>
+    
+    <p>Gender:</p>
+    <label for="male"> Male:</label>
+    <input type="radio" id="male" name="gender" value="male">
+    
+    <label for="female"> Female:</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="Prefer Not To Say"> Prefer not to Say:</label>
+    <input type="radio" id="prefer not to say" name="prefer not to say" value="prefer not to say">
+    
+</fieldset>
+
+<fieldset>
+     
+    <legend> Course Section </legend>
+    <label for="course"> Select Course:</label>
+    <select id="course" name="course">
+    <option value="bsit"> BSIT</option>
+    <option value="bscs"> BSCS</option>
+    <option value="bsemc"> BSEMC</option>
+    <option value="bsis"> BSIS</option>
+    </select>
+    
+    <br><br>
+    
+    <label>Year level:</label><br>
+    <input type="radio" name="year" value="1"> 1st year <br>
+    <input type="radio" name="year" value="2"> 2nd year<br>
+    <input type="radio" name="year" value="3"> 3rd year<br>
+    <input type="radio" name="year" value="4"> 4th year<br>
+    </fieldset>
+    
+    <fieldset>
+    <legend> Skills </legend>
+    
+    <br><br>
+    <input type="checkbox"> HTML </input><br>
+    <input type="checkbox"> JavaScript </input><br>
+    <input type="checkbox"> CSS </input><br>
+    <input type="checkbox"> PYTHON </input><br>
+    </fieldset>
+    
+    <fieldset>
+    <legend>Upload</legend>
+    <label for="photo">Upload Students ID (PNG/JPG):</label>
+    <br><br>
+    <input type="file" id="photo" name="photo" accept=".jpg,.png,.jpeg" required>
+    </fieldset>
+    
+    <fieldset>
+    <legend>Additional Information</legend>
+    <label for="reason"> Why did you choose the course? </label><br><br>
+    <textarea 
+     id="reason"
+     name="reason"
+     cols="40"
+     rows="6"
+     placeholder="Write your answer here">
+    </textarea>
+    </fieldset>
+   
+</body>
+
+</html>
